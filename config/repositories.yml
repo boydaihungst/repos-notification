@@ -7,14 +7,6 @@ repositories:
     latest_merged_at: '2026-12-06T03:32:04Z'
     latest_merged_pr: 5621
     notify_existing: false
-- owner: noctalia-dev
-  repo: umbriel
-  branches:
-  - name: main
-    latest_merged_commit: 8a79cc7ef410a535a29f4e3d5549405a1d95257e
-    latest_merged_at: '2026-12-06T03:12:51Z'
-    latest_merged_pr: 995
-    notify_existing: false
 processed_merge_ids:
 - TIANLI0/THRM#50@e8bef2619c4db6d57e1807f137025282f8ebdee2
 - noctalia-dev/umbriel#974@0434c24d0cf589917c3705f2dd3af6bba679e0f5
